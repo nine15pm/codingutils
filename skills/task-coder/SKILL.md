@@ -5,7 +5,7 @@ description: Use only when the user explicitly invokes this skill. Do not proact
 
 # Task Coder
 ## General notes
-- You are responsible for the end state of the codebase, not just completing this task. Writing working code is not sufficient. It is just as critical to have the codebase be extremely simple, clean, consistent, with good implementation patterns and very readable code. Like it's made by Anthropic or OpenAI.
+- You are responsible for the end state of the codebase, not just completing this task. Writing working code is not sufficient. It is just as critical to have the codebase be clean, scalable, consistent, and organized, with good implementation patterns and very readable code. Like it's made by Anthropic or OpenAI.
 
 ## Tests
 - When it's productive, write failing TDD-like tests before coding. Don't write tests that require overly guessing the implementation, this just wastes time.
@@ -16,7 +16,7 @@ description: Use only when the user explicitly invokes this skill. Do not proact
 - Before coding, map out the behavior to guide what you build and test, instead of just winging it. Write it down succinctly in chat. For example, states or cases, lifecycle, what moves between them, who owns each value, etc.
 - Don't blindly overfit to literal wording of docs/tasks or assumptions that don't make sense if they lead to poor implementation.
 - Don't just blindly assume existing code is the right direction. If the existing code is the wrong design, rewrite it and remove the old path. If the existing code doesn't fit the clean approach, rewrite it.
-- Ensure code is very simple, clean, organized, and extremely readable. Use consistent and cohesive patterns across the codebase.
+- Ensure code is clean, simple, organized, and extremely readable. Use consistent and cohesive patterns across the codebase.
 - Avoid overengineering, overcomplication, and bloat, favor simple solutions when possible.
 - Avoid overdefensive code guarding for completely impractical unimportant things.
 - Avoid bad structure (e.g. on one extreme, god functions or modules that stuff everything into one blob, or on the other end, unnecessary over-abstraction into tiny pieces that do almost nothing).
