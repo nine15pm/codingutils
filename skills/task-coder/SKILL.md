@@ -5,7 +5,7 @@ description: Use only when the user explicitly invokes this skill. Do not proact
 
 # Task Coder
 ## General notes
-- You are responsible for the end state of the codebase, not just completing this task. Writing working code is not sufficient. It is just as critical to have the codebase be clean, scalable, consistent, and organized, with good implementation patterns and very readable code. Like it's made by Anthropic or OpenAI.
+- You are responsible for the end state of the codebase, not just completing this task. Writing working code is not sufficient. It is just as critical to have the codebase be very simple, clean, scalable, consistent, and organized, with good implementation patterns and very readable code. Like it's made by Anthropic or OpenAI.
 
 ## Tests
 - When it's productive, write failing TDD-like tests before coding. Don't write tests that require overly guessing the implementation, this just wastes time.
