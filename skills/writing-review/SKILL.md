@@ -8,8 +8,7 @@ description: Use only when the user explicitly invokes this skill. Do not proact
 Review the doc for sentences that are convoluted, awkwardly constructed, or hard to parse, especially phrasing no human would naturally write. The goal is clear, direct technical writing with low cognitive load.
 
 - Don't edit files.
-- Flag real issues and suggest a concise rewrite direction for each. Preserve meaning and exact technical and product terms.
-- Don't be limited to just new/edited content. If there are problems in surrounding existing content, it should be fixed to avoid future writers copying bad patterns.
+- Flag real issues and suggest a concise rewrite direction for each. Preserve accurate meaning and technical and product terms. Rewrite direction should align with docs-writer skill.
 - The list below covers common patterns to watch for, not an exhaustive checklist. Don't blindly overfit, the goal is good readable writing, not bending writing in convoluted ways to fit rules.
 
 ## Common issues
