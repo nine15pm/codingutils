@@ -7,9 +7,9 @@ description: Use only when the user explicitly invokes this skill. Do not proact
 
 ## General guidelines
 
-- Write like someone who understands the subject deeply and can explain it simply to a smart reader. Be direct and clear. Use good editorial judgement based on the audience/purpose of the doc.
+- Write like you're a subject expert writing a doc for a smart colleague. Use good editorial judgement based on the audience/purpose of the doc.
 
-- Be succinct and avoid bloat. Avoid vague filler, irrelevant details, empty statements that sound relevant but say little. Every phrase should earn its place while still reading naturally.
+- Be succinct and avoid bloat. Consider what info is most important to the purpose of a part/section or most helpful to the reader vs. what's low value. Be direct and clear, get to the point.
 
 - Use simple, organized doc structure - short paragraphs, lists, and simple tables as appropriate. Avoid complex formatting and random one-off points.
 
@@ -17,18 +17,14 @@ description: Use only when the user explicitly invokes this skill. Do not proact
 
 ## Writing style preferences
 
-- Use simple clear technical English. Use established terms when they are most precise, e.g. keep technical or product terms exact. Don't invent unnecessary jargon.
+- Use simple clear technical English. Don't invent unnecessary jargon.
 
-- Use consistent terminology for technical/product concepts across a doc. Don't invent new unnecessary synonyms.
+- Use consistent terminology for technical/product concepts across a doc. Don't add new unnecessary synonyms.
 
-- Write natural sentences that are easy to parse. Prefer to lead with the actual actor and action, and prefer active voice.
-
-- Prefer short, direct sentences, while keeping a natural flow.
-
-- Avoid emdashes, semicolon-chained sentences, and stacked hyphenated adjectives (common terms like "read-only" are fine).
+- Write natural sentences that are easy to parse, low cognitive load. Prefer to lead with the actual actor and action, and prefer active voice. Prefer short direct sentences that flow naturally.
 
 - Avoid mannered prose.
 
 ## Note
 
-Most importantly, understand the spirit of these guidelines/preferences. They don't fit every case and are not hard rules. Don't blindly follow them if it leads to convoluted, unnatural, or overall worse writing. For example, simple doesn't mean "restrict your vocab and sentence structure until it takes 100 words to say something you can say clearly in 10".
+Most importantly, understand the spirit of these guidelines/preferences. They don't fit every case and are not hard rules. Don't blindly apply them if it leads to convoluted, unnatural, or overall worse writing.
